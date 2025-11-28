@@ -1,0 +1,6 @@
+@szerverHF04.Enpoint_HostAddress = http://localhost:5274
+
+GET {{szerverHF04.Enpoint_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

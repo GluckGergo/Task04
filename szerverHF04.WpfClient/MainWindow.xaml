@@ -1,0 +1,15 @@
+﻿<Window x:Class="szerverHF04.WpfClient.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:szerverHF04.WpfClient"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Button HorizontalAlignment="Right" Margin="0,0,10,100" Content="Import" Click="Import_Image" Width="100" Height="50"></Button>
+        <Button HorizontalAlignment="Right" Margin="0,100,10,0" Content="Greyscale" Click="Greyscale" Width="100" Height="50"/>
+        <Image Height="300" Width="300" Margin="10,0,00,0" HorizontalAlignment="Left" x:Name="imgPicture"/>
+        <ProgressBar Width="200" Height="25" HorizontalAlignment="Right" Margin="0,300,10,0" x:Name="imgPogressbar"/>
+    </Grid>
+</Window>
